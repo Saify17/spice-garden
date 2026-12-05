@@ -27,7 +27,7 @@ function DishCard({ dish, lang, t, qty, onAdd, onSetQty }) {
         <img
           src={dish.photo}
           alt={dish.name[lang]}
-          className="h-44 w-full object-cover"
+          className="h-56 md:h-44 w-full object-cover"
           loading="lazy"
         />
         {badge && (
