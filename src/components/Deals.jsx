@@ -18,7 +18,7 @@ export default function Deals({ t, lang, cart, onAdd, onSetQty }) {
                 <img
                   src={deal.photo}
                   alt={deal.name[lang]}
-                  className="h-44 w-full object-cover"
+                  className="h-56 md:h-44 w-full object-cover"
                   loading="lazy"
                 />
                 <div className="flex flex-1 flex-col p-4">
